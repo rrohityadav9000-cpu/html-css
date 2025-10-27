@@ -1,0 +1,29 @@
+header {
+    font:   sans-serif;
+    background-color: #e48f27;
+    padding: 10px;
+    margin:0;
+    text-align: center;
+}
+
+h1{
+    color: #e7ecf1;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: #e9ecef;
+    margin: 5px 0;
+    padding: 10px;
+
+a {
+    color: #f8f8fe;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
